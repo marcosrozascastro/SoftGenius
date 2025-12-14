@@ -1,0 +1,4 @@
+sourcecode/ServidorSoftGenius/ServidorSoftGenius/target/servidorsoftgenius-0.0.1-SNAPSHOT.jar filter=lfs diff=lfs merge=lfs -text
+SoftGenius_Setup.exe filter=lfs diff=lfs merge=lfs -text
+SoftGeniusCodigo.rar filter=lfs diff=lfs merge=lfs -text
+SoftGenius_Setup.rar filter=lfs diff=lfs merge=lfs -text

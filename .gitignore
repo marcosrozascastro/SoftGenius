@@ -1,0 +1,5 @@
+SoftGenius_Setup.exe 
+*.exe 
+*.jar 
+*.rar 
+target/ 
